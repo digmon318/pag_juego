@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eternal Eclipse - Antagonistas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: linear-gradient(to bottom, #1a001a, #0d0d0d);
+      color: #f0e6f6;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: #2b002b;
+      box-shadow: 0 0 15px #800000 inset;
+    }
+
+    header h1 {
+      font-family: "Cinzel Decorative", fantasy;
+      font-size: 3rem;
+      color: #ff1a1a;
+      text-shadow: 0 0 10px #660000;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: #f0e6f6;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff1a1a;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    .card {
+      background: #1a001a;
+      border: 2px solid #660066;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+      overflow: hidden;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card h2 {
+      margin: 0.5rem;
+      color: #ff4d4d;
+      font-family: "Cinzel Decorative", fantasy;
+    }
+    .card p {
+      display: none;
+      padding: 0.5rem 1rem;
+    }
+    .card:hover p {
+      display: block;
+    }
+
+    .stats {
+      padding: 0.5rem 1rem;
+      font-size: 0.9rem;
+      color: #d9b3ff;
+    }
+  </style>
+  <script>
+    function seleccionarAntagonista(nombre) {
+      alert("Te enfrentarás a " + nombre + "...");
+      window.location.href = "cargar.html"; // redirige a la página de carga
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Selecciona el jefe al que te enfrentarás</h1>
+  </header>
+
+  <section class="grid">
+    <div class="card" onclick="seleccionarAntagonista('Margit el Augurio Caído')">
+      <img src="img/boss1.jpg" alt="Margit">
+      <h2>Margit el Augurio Caído</h2>
+      <div class="stats">Fuerza: 85 | Magia: 60 | Agilidad: 70</div>
+      <p>Un poderoso enemigo que se interpone en el camino de los Tarnished, usa magia oscura y gran destreza física.</p>
+    </div>
+
+    <div class="card" onclick="seleccionarAntagonista('Godrick el Injertado')">
+      <img src="https://eldenring.wiki.fextralife.com/file/Elden-Ring/godrick_the_grafted_bosses_elden_ring_wiki_600px.jpg" alt="Godrick">
+      <h2>Godrick el Injertado</h2>
+      <div class="stats">Fuerza: 95 | Magia: 40 | Agilidad: 55</div>
+      <p>Un semidiós grotesco que se ha injertado partes de otros guerreros para obtener más poder.</p>
+    </div>
+
+    <div class="card" onclick="seleccionarAntagonista('Maliketh, la Hoja Negra')">
+      <img src="img/boss 3.jpg" alt="Maliketh">
+      <h2>Maliketh, la Hoja Negra</h2>
+      <div class="stats">Fuerza: 100 | Magia: 70 | Agilidad: 80</div>
+      <p>El guardián de la Runa de la Muerte, un guerrero letal con poderes oscuros y devastadores.</p>
+    </div>
+  </section>
+</body>
+</html>

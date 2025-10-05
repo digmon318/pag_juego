@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cargando Juego...</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: radial-gradient(circle at center, #000000, #0a0a0a, #1a1a1a);
+      color: #e6e6e6;
+      font-family: "Cinzel Decorative", serif;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #f5c518;
+      text-shadow: 0 0 15px #b8860b, 0 0 30px #ffcc00;
+      margin-bottom: 30px;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { text-shadow: 0 0 10px #b8860b; }
+      50% { text-shadow: 0 0 25px #ffcc00; }
+      100% { text-shadow: 0 0 10px #b8860b; }
+    }
+
+    .progress-bar {
+      width: 400px;
+      height: 25px;
+      background: #333;
+      border: 2px solid #666;
+      border-radius: 15px;
+      overflow: hidden;
+      margin: 0 auto;
+      box-shadow: 0 0 15px #000 inset;
+    }
+
+    .progress {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #d4af37, #ffdf00, #ffd700);
+      animation: load 6s forwards;
+    }
+
+    @keyframes load {
+      0% { width: 0%; }
+      100% { width: 100%; }
+    }
+
+    .loading-text {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      color: #ccc;
+      letter-spacing: 3px;
+      animation: blink 1.5s infinite;
+    }
+
+    @keyframes blink {
+      0%, 50%, 100% { opacity: 1; }
+      25%, 75% { opacity: 0; }
+    }
+  </style>
+  <script>
+    // Redirige al juego cuando termine la animación (6s)
+    setTimeout(() => {
+      window.location.href = "final.html"; // Cambia por la página real del juego
+    }, 6000);
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>Cargando...</h1>
+    <div class="progress-bar">
+      <div class="progress"></div>
+    </div>
+    <div class="loading-text">Preparando tu aventura</div>
+  </div>
+</body>
+</html>

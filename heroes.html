@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selecciona tu Personaje</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: linear-gradient(to bottom, #001a33, #0d1a26);
+      color: #fff;
+      overflow: hidden; /* elimina scroll */
+    }
+
+    header {
+      text-align: center;
+      padding: 10px;
+      background: #003366;
+      box-shadow: 0 0 15px #004d4d inset;
+    }
+
+    header h1 {
+      font-family: "Cinzel Decorative", fantasy;
+      font-size: 2.5rem;
+      color: #00e6e6;
+      text-shadow: 0 0 10px #003333;
+      margin: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: 1rem;
+      padding: 1rem;
+      height: calc(100vh - 70px); /* ocupa pantalla menos header */
+      box-sizing: border-box;
+    }
+
+    .card {
+      background: #00334d;
+      border: 2px solid #006680;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+      overflow: hidden;
+      transition: transform 0.3s, border 0.3s;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      border: 2px solid #00ffff;
+    }
+
+    .card img {
+      width: 100%;
+      height: 140px; /* más pequeñas */
+      object-fit: cover;
+    }
+
+    .card h2 {
+      margin: 0.3rem;
+      font-size: 1rem;
+      text-align: center;
+      color: #ffff66;
+      font-family: "Cinzel Decorative", fantasy;
+    }
+
+    .stats {
+      padding: 0.3rem;
+      font-size: 0.8rem;
+      text-align: center;
+      color: #ccffcc;
+    }
+
+    .card p {
+      display: none;
+      padding: 0.3rem;
+      font-size: 0.8rem;
+      text-align: justify;
+    }
+
+    .card:hover p {
+      display: block;
+    }
+  </style>
+  <script>
+    function seleccionarHeroe(nombre) {
+      alert("Has seleccionado a " + nombre + " como tu héroe.");
+      window.location.href = "antagonistas.html";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Selecciona tu Personaje</h1>
+  </header>
+
+  <section class="grid">
+    <div class="card" onclick="seleccionarHeroe('Melina')">
+      <img src="img/heroe 6.jpeg" alt="Melina">
+      <h2>Melina</h2>
+      <div class="stats">Fuerza: 50 | Magia: 90 | Agilidad: 65</div>
+      <p>Un espíritu benevolente que guía al Sinluz en su travesía, otorgando bendiciones y sabiduría.</p>
+    </div>
+
+    <div class="card" onclick="seleccionarHeroe('Blaidd')">
+      <img src="img/heroe 1.jpg" alt="Blaidd">
+      <h2>Blaidd, el Medio Lobo</h2>
+      <div class="stats">Fuerza: 95 | Magia: 40 | Agilidad: 80</div>
+      <p>Un guerrero leal y feroz con forma de hombre lobo que apoya al Sinluz en su aventura.</p>
+    </div>
+
+    <div class="card" onclick="seleccionarHeroe('Hechicero Rogier')">
+      <img src="img/heroe 2.jpg" alt="Hechicero Rogier">
+      <h2>Hechicero Rogier</h2>
+      <div class="stats">Fuerza: 40 | Magia: 95 | Agilidad: 55</div>
+      <p>Un mago sabio que ofrece sus conocimientos y poder al servicio de los Tarnished.</p>
+    </div>
+
+    <div class="card" onclick="seleccionarHeroe('Ranni la Bruja')">
+      <img src="img/heroe 3.jpg" alt="Ranni">
+      <h2>Ranni la Bruja</h2>
+      <div class="stats">Fuerza: 45 | Magia: 100 | Agilidad: 70</div>
+      <p>Una bruja misteriosa que guía al Sinluz hacia un destino alternativo, con gran dominio de la magia lunar.</p>
+    </div>
+
+    <div class="card" onclick="seleccionarHeroe('Alexander el Guerrero Jarro')">
+      <img src="img/heroe 4.jpeg" alt="Alexander">
+      <h2>Alexander el Guerrero Jarro</h2>
+      <div class="stats">Fuerza: 85 | Magia: 20 | Agilidad: 40</div>
+      <p>Un noble jarro guerrero con un espíritu inquebrantable que ayuda a los héroes en su misión.</p>
+    </div>
+
+    <div class="card" onclick="seleccionarHeroe('Sir Gideon Ofnir')">
+      <img src="img/heroe 5.jpg" alt="Gideon">
+      <h2>Sir Gideon Ofnir</h2>
+      <div class="stats">Fuerza: 60 | Magia: 85 | Agilidad: 50</div>
+      <p>El Omnisciente, un sabio guerrero y hechicero que aporta conocimiento y poder a la causa de los héroes.</p>
+    </div>
+  </section>
+</body>
+</html>
